@@ -26,7 +26,7 @@ val versions = new {
   val http4s = "0.23.39"
   val logback = "1.2.13"
   val micrometer = "1.9.2"
-  val munit = "1.3.6"
+  val munit = "1.3.7"
   val catsEffectMunit = "2.2.1"
 }
 
